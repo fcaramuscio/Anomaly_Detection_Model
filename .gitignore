@@ -1,0 +1,18 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Local Python environments
+.venv/
+venv/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Keep dataset documentation, but never commit raw or derived dataset files
+datasets/**
+!datasets/**/
+!datasets/README.md
+!datasets/**/README.md
